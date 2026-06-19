@@ -11,7 +11,7 @@
     <ScrollView>
         <StackLayout Padding="16" Spacing="10">
 
-            <Label Text="Сумма кредита (руб.):" />
+            <Label Text="Сумма кредита (руб.):" FontSize="16"/>
             <Frame BorderColor="Gray" CornerRadius="6" Padding="4" HasShadow="False">
                 <Entry x:Name="entrySumma"
        Placeholder="Например: 500000"
@@ -19,7 +19,7 @@
        TextColor="Black" />
             </Frame>
 
-            <Label Text="Срок (месяцев):" />
+            <Label Text="Срок (месяцев):" FontSize="16"/>
             <Frame BorderColor="Gray" CornerRadius="6" Padding="4" HasShadow="False">
                 <Entry x:Name="entrySrok"
        Placeholder="Например: 12"
@@ -27,7 +27,7 @@
        TextColor="Black" />
             </Frame>
 
-            <Label Text="Вид платежа:" />
+            <Label Text="Вид платежа:" FontSize="16"/>
             <Frame BorderColor="Gray" CornerRadius="6" Padding="4" HasShadow="False">
                 <Picker x:Name="pickerVid"
         SelectedIndexChanged="OnVidChanged"
@@ -40,7 +40,7 @@
                 </Picker>
             </Frame>
 
-            <Label x:Name="labelStavka" Text="Процентная ставка: 5%" />
+            <Label x:Name="labelStavka" Text="Процентная ставка: 5%" FontSize="16"/>
             <Slider x:Name="sliderStavka"
         ValueChanged="OnStavkaChanged"
         MinimumTrackColor="#e53935"
@@ -50,12 +50,14 @@
                     Clicked="OnRaschitat"
                     BackgroundColor="#2196F3"
                     TextColor="White"
-                    CornerRadius="6" />
+                    CornerRadius="20" 
+                    Margin="10,15,10,0"/>
             <Button Text="Static"
         Clicked="OnStaticClicked"
         BackgroundColor="#4caf50"
         TextColor="White"
-        CornerRadius="6" />
+        CornerRadius="20"
+                    Margin="10,5,10,0"/>
             <Frame x:Name="frameResult"
                    BorderColor="#2196F3"
                    CornerRadius="8"

@@ -13,8 +13,8 @@
                FontAttributes="Bold"
                TextColor="#ffffff" />
         <Frame BorderColor="#e53935"
-               CornerRadius="8"
-               Padding="12"
+               CornerRadius="10"
+               Padding="18"
                HasShadow="True"
                BackgroundColor="#1e1e1e">
             <StackLayout Spacing="6">
@@ -30,7 +30,8 @@
         </Frame>
         <Label Text="Текущая дата:"
                FontSize="16"
-               TextColor="#ffffff" />
+               TextColor="#ffffff" 
+               Margin="0,20,0,0"/>
         <DatePicker x:Name="datePicker"
                     Format="dd/MM/yyyy"
                     HorizontalOptions="Fill"

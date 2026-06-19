@@ -14,7 +14,7 @@
 
         <Label x:Name="LabelOpis"
                TextColor="#cccccc"
-               FontSize="14"
+               FontSize="16"
                HorizontalTextAlignment="Center" />
 
         <Label x:Name="LabelSlider"
